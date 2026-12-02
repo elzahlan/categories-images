@@ -5,7 +5,7 @@ Wordpress Plugin
 
 **Requires at least:** Wordpress 4.0
 
-**Tested up to:** Wordpress 6.9.4
+**Tested up to:** Wordpress 7.2
 
 **Stable tag:** 3.3.4
 
