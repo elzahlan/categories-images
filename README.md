@@ -7,7 +7,7 @@ Wordpress Plugin
 
 **Tested up to:** Wordpress 7.2
 
-**Stable tag:** 3.3.4
+**Stable tag:** 3.3.5
 
 ## Description ##
 
@@ -59,6 +59,9 @@ Please check the documentation page:
 [https://zahlan.net/blog/2012/06/categories-images/](https://zahlan.net/blog/2012/06/categories-images/)
 
 ## Changelog ##
+
+### 3.3.5 ###
+* Bug Fix: Added the missing `z_taxonomy_image_url` field to tags in the WordPress REST API.
 
 ### 3.3.4 ###
 * Security: Fixed stored XSS in the `[z_taxonomy_image]` shortcode by escaping fallback and stored image URLs when `format="url"`.

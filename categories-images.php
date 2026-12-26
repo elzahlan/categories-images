@@ -8,7 +8,7 @@
  * Plugin URI: https://zahlan.net/blog/categories-images/
  * Description: Categories Images Plugin allow you to add an image to category or any custom term.
  * Author: Muhammad El Zahlan
- * Version: 3.3.4
+ * Version: 3.3.5
  * Author URI: https://zahlan.net/
  * Domain Path: /languages
  * Text Domain: categories-images
@@ -22,7 +22,7 @@ if (!defined('Z_PLUGIN_URL'))
     define('Z_PLUGIN_URL', untrailingslashit(plugins_url('', __FILE__)));
 
 if (!defined('ZCI_VERSION'))
-    define('ZCI_VERSION', '3.3.4');
+    define('ZCI_VERSION', '3.3.5');
 
 class ZCategoriesImages
 {
@@ -480,7 +480,10 @@ class ZCategoriesImages
             if (in_array($taxonomy, $zci_options['excluded_taxonomies']))
                 continue;
             
-            register_rest_field($taxonomy, 'z_taxonomy_image_url', [
+            // WordPress core names the REST object type of 'post_tag' terms 'tag'
+            $object_type = ('post_tag' === $taxonomy) ? 'tag' : $taxonomy;
+
+            register_rest_field($object_type, 'z_taxonomy_image_url', [
                 'get_callback' => [$this, 'zGetTermImage'],
                 'update_callback' => null,
                 'schema' => null,
