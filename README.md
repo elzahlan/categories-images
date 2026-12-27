@@ -7,7 +7,7 @@ Wordpress Plugin
 
 **Tested up to:** Wordpress 7.2
 
-**Stable tag:** 3.3.5
+**Stable tag:** 3.3.6
 
 ## Description ##
 
@@ -33,7 +33,7 @@ Categories Images settings menu is now under Settings > Categories Images to avo
 From the settings menu, you can exclude any taxonomies from the plugin to avoid conflicts with other plugins like WooCommerce!
 
 ### Documentation ###
-Documentation is now available inside the plugin settings menu. for more information please visit the [Categories Images](https://zahlan.net/blog/2012/06/categories-images/).
+Documentation is now available inside the plugin settings menu. for more information please visit the [Categories Images](https://zahlan.net/categories-images/).
 
 ## Installation ##
 
@@ -56,9 +56,12 @@ You're done! The plugin is ready to use, for more please check the plugin descri
 ## Frequently Asked Questions ##
 
 Please check the documentation page:
-[https://zahlan.net/blog/2012/06/categories-images/](https://zahlan.net/blog/2012/06/categories-images/)
+[https://zahlan.net/categories-images/](https://zahlan.net/categories-images/)
 
 ## Changelog ##
+
+### 3.3.6 ###
+* Documentation: The plugin documentation moved to https://zahlan.net/categories-images/
 
 ### 3.3.5 ###
 * Bug Fix: Added the missing `z_taxonomy_image_url` field to tags in the WordPress REST API.
